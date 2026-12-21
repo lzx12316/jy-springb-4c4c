@@ -2,16 +2,15 @@
 
 > 🎓 **计算机毕业设计 · 基于SpringBoot的在线文档管理系统的设计与实现**
 >
-> 本仓库只放**项目介绍 + 运行截图**（截图是站点带水印的原图，存在仓库 `images/` 里）。
+> 本仓库只放**项目介绍 + 运行截图**（截图存放在仓库 `images/` 目录）。
 >
-> 👉 **完整可运行源码 / 数据库脚本 / 部署文档：[点我获取](https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E6%96%87%E6%A1%A3%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github)**
+> 👉 **完整可运行源码 / 数据库脚本 / 部署文档：请加微信 ir9372 获取**
 >
-> 💬 咨询微信：**ir9372**　|　🌐 更多项目：[极客代码 geekcode.top](https://geekcode.top/?utm_source=github)
+> 💬 咨询微信：**ir9372**（备注：项目名）
 >
-> 📌 项目详情页：<https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E6%96%87%E6%A1%A3%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github>
+> 📌 更多项目欢迎加微信咨询
 
-
-<table><td width="230" align="center"><a href="https://geekcode.top/?utm_source=github"><img src="images/09.jpg" alt="微信名片" width="220"></a><br><b>扫码加微信 ir9372</b></td><td valign="middle">📦 源码 = 项目介绍 + 全部运行截图 + 数据库 + 部署文档<br>👉 点上方任意截图，直接跳到 <b>极客代码 geekcode.top</b> 详情页</td></table>
+<table><td width="230" align="center"><img src="images/09.jpg" alt="微信名片" width="220"><br><b>扫码加微信 ir9372</b></td><td valign="middle">📦 源码 = 项目介绍 + 全部运行截图 + 数据库 + 部署文档<br>👉 需要源码 / 部署 / 答疑，请扫码或搜索微信号 <b>ir9372</b></td></table>
 
 ---
 
@@ -20,7 +19,7 @@
 <p>本项目面向组织内部文档与公告管理场景，基于 Spring Boot 与 MyBatis-Plus 构建后台管理系统，使用 Shiro 实现登录认证与访问控制，前端采用 Vue 集成方式。系统后台提供部门信息、员工、岗位、公告信息、文档信息等管理页面，支持管理员统一维护部门、员工、岗位等基础数据，并对公告与文档信息进行集中管理。适用于需要内部资料归档、公告发布、部门与员工信息维护的管理人员。整体架构以 MySQL 作为数据存储，后端通过控制器提供接口，前端路由与后台页面相对应，形成以管理员为核心的在线文档管理后台。</p>
 <h2>技术架构</h2>
 <p>项目采用前后端集成式架构，后端基于 Spring Boot 提供接口服务，前端基于 Vue 构建后台管理页面。系统通过 Shiro 完成登录认证与后台访问控制，通过 MyBatis-Plus 完成业务数据持久化，数据库使用 MySQL。</p>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E6%96%87%E6%A1%A3%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/01.jpg" alt="架构图"></a></p>
+<p><img src="images/01.jpg" alt="架构图"></p>
 <p>后端接口控制器包括 BumenxinxiController、YuangongController、GonggaoxinxiController、GangweiController、WendangxinxiController、UserController、ConfigController、FileController、CommonController。其中业务控制器对应部门信息、员工、公告信息、岗位、文档信息等功能，UserController 提供用户相关接口能力，ConfigController 提供配置相关接口能力，FileController 提供文件相关接口能力，CommonController 提供公共接口能力。</p>
 <p>数据库设计围绕组织内部文档管理业务展开，核心业务对象包括部门信息、员工、岗位、公告信息、文档信息。系统通过 MyBatis-Plus 对业务实体进行数据访问，具体表字段与表关系未在提供上下文中展示。</p>
 <p>核心技术选型理由如下：Spring Boot 用于快速搭建后端服务并集成常用组件；MyBatis-Plus 用于简化数据库访问与业务对象持久化；Shiro 用于实现后台登录认证与访问控制；MySQL 用于存储部门、员工、岗位、公告、文档等业务数据；Vue 用于构建后台管理界面，并通过路由与后端接口协同完成页面访问。</p>
@@ -59,19 +58,19 @@
 <h2>六、功能模块截图</h2>
 <h3>后台管理端</h3>
 <h4>后台-部门信息</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E6%96%87%E6%A1%A3%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/02.jpg" alt="后台-部门信息"></a></p>
+<p><img src="images/02.jpg" alt="后台-部门信息"></p>
 <h4>后台-岗位</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E6%96%87%E6%A1%A3%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/03.jpg" alt="后台-岗位"></a></p>
+<p><img src="images/03.jpg" alt="后台-岗位"></p>
 <h4>后台-公告信息</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E6%96%87%E6%A1%A3%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/04.jpg" alt="后台-公告信息"></a></p>
+<p><img src="images/04.jpg" alt="后台-公告信息"></p>
 <h4>后台首页</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E6%96%87%E6%A1%A3%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/05.jpg" alt="后台首页"></a></p>
+<p><img src="images/05.jpg" alt="后台首页"></p>
 <h4>后台-登录</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E6%96%87%E6%A1%A3%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/06.jpg" alt="后台-登录"></a></p>
+<p><img src="images/06.jpg" alt="后台-登录"></p>
 <h4>后台-文档信息</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E6%96%87%E6%A1%A3%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/07.jpg" alt="后台-文档信息"></a></p>
+<p><img src="images/07.jpg" alt="后台-文档信息"></p>
 <h4>后台-员工</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E6%96%87%E6%A1%A3%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github" title="查看完整源码"><img src="images/08.jpg" alt="后台-员工"></a></p>
+<p><img src="images/08.jpg" alt="后台-员工"></p>
 
 ---
 
@@ -80,9 +79,8 @@
 | 项目 | 说明 |
 | --- | --- |
 | 项目名 | 基于SpringBoot的在线文档管理系统的设计与实现 |
-| 运行截图 | 本文 8 张（站点带水印原图，仓库 `images/` 目录） |
-| 完整源码 | [https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E6%96%87%E6%A1%A3%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github](https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E5%9C%A8%E7%BA%BF%E6%96%87%E6%A1%A3%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0?utm_source=github) |
-| 咨询微信 | **ir9372**（备注：jingpin-yuanma） |
-| 更多项目 | [极客代码 geekcode.top](https://geekcode.top/?utm_source=github) |
+| 运行截图 | 本文 8 张（仓库 `images/` 目录） |
+| 获取源码 | 加微信 **ir9372**（备注：项目名） |
+| 更多项目 | 加微信 **ir9372** 咨询 |
 
 > 需要源码、部署、改配置、跑不起来等问题，加微信 ir9372 沟通，说明项目名即可。
